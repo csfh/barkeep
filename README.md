@@ -21,6 +21,8 @@ Offline, from the repository root: `lua5.1 tools/test_barkeep.lua` and `lua5.1 t
 Put `src/` in the game's `Interface/AddOns/` folder under the name `Barkeep` (or run `../link.sh barkeep`), then
 restart the game.
 
-## Licence
+## License
 
-MIT (see `LICENSE`).
+MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Christoffer Hallas.
+
+If you send a pull request or other contribution, you agree to the [CLA](CLA.md).
