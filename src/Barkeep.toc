@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Barkeep
+## Notes: Writes the key bindings on the action bars short (S1, C1, A1, ACQ for Ctrl-Alt-Q, S_ for Shift-Space) in Fira Sans Bold, outlined, with a shadow, and their cooldown numbers in the same font. Keeps the main action bar on its own page: the page arrows are hidden and the keys that turn it do nothing.
+## Version: 0.5.0
+## IconTexture: Interface\AddOns\Barkeep\Media\Barkeep
+## AddonCompartmentFunc: Barkeep_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: Barkeep_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: Barkeep_OnAddonCompartmentLeave
+## Dependencies: Swatch
+## X-License: MIT
+
+Barkeep.lua
+Paging.lua
+Page.lua
